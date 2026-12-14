@@ -4,16 +4,6 @@ The official mark for **PyGraphy**: a periwinkle **P** whose bowl is a plotted
 curve, with one amber data point. It is built from the app's own warm-dark
 palette, so the icon, the window, and the docs agree.
 
-## What to send Cursor
-
-Send the whole folder, or just these two files:
-
-1. `assets/logo/pygraphy-icon.svg` — the master artwork, 1024 × 1024, scalable.
-2. `CURSOR_PROMPT.md` — exact instructions for wiring it into the repo.
-
-If Cursor can only take one image, give it `assets/logo/pygraphy-icon-1024.png`.
-If it needs the wordmark, give it `assets/logo/pygraphy-lockup-dark.svg`.
-
 ## Files
 
 | File | Use |
